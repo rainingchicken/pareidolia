@@ -1,0 +1,1 @@
+global.clicked_face = false
