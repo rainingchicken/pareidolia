@@ -35,6 +35,7 @@
   },
   "name":"pareidolia",
   "resources":[
+    {"id":{"name":"fnt_pixel","path":"fonts/fnt_pixel/fnt_pixel.yy",},},
     {"id":{"name":"obj_btn_restart","path":"objects/obj_btn_restart/obj_btn_restart.yy",},},
     {"id":{"name":"obj_btn","path":"objects/obj_btn/obj_btn.yy",},},
     {"id":{"name":"obj_controller","path":"objects/obj_controller/obj_controller.yy",},},
@@ -42,7 +43,9 @@
     {"id":{"name":"obj_room","path":"objects/obj_room/obj_room.yy",},},
     {"id":{"name":"game","path":"rooms/game/game.yy",},},
     {"id":{"name":"gameover","path":"rooms/gameover/gameover.yy",},},
+    {"id":{"name":"good_ending","path":"rooms/good_ending/good_ending.yy",},},
     {"id":{"name":"menu","path":"rooms/menu/menu.yy",},},
+    {"id":{"name":"timer_callback","path":"scripts/timer_callback/timer_callback.yy",},},
     {"id":{"name":"spr_btn","path":"sprites/spr_btn/spr_btn.yy",},},
     {"id":{"name":"spr_face","path":"sprites/spr_face/spr_face.yy",},},
     {"id":{"name":"spr_room","path":"sprites/spr_room/spr_room.yy",},},
@@ -53,6 +56,7 @@
     {"roomId":{"name":"menu","path":"rooms/menu/menu.yy",},},
     {"roomId":{"name":"game","path":"rooms/game/game.yy",},},
     {"roomId":{"name":"gameover","path":"rooms/gameover/gameover.yy",},},
+    {"roomId":{"name":"good_ending","path":"rooms/good_ending/good_ending.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

@@ -7,5 +7,6 @@ if(!global.clicked_face) {
 global.clicked_face = false
 
 if (global.tries <= 0) {
+	time_source_destroy(_time_source)
 	room_goto(gameover)
 }
